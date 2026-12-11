@@ -82,7 +82,7 @@ require __DIR__.'/../includes/header.php';
     <div class="form-group"><label>Pasien *</label><select name="id_pasien" required><option value="">Pilih pasien</option><?php foreach ($patients as $patient): ?><option value="<?=$patient['id_pasien']?>" <?=$data['id_pasien'] == $patient['id_pasien'] ? 'selected' : ''?>><?=e($patient['nama'])?></option><?php endforeach; ?></select></div>
     <div class="form-group"><label>Dokter *</label><select name="id_dokter" required><option value="">Pilih dokter</option><?php foreach ($doctors as $doctor): ?><option value="<?=$doctor['id_dokter']?>" <?=$data['id_dokter'] == $doctor['id_dokter'] ? 'selected' : ''?>><?=e($doctor['nama_dokter'].' · '.$doctor['spesialis'])?></option><?php endforeach; ?></select></div>
     <div class="form-group"><label>Tanggal kunjungan *</label><input type="date" name="tgl_kunjungan" max="<?=e(tanggalAcuan())?>" required value="<?=e($data['tgl_kunjungan'])?>"></div>
-    <div class="form-group"><label>Biaya (Rp) *</label><input type="number" name="biaya" min="1" step="1" required value="<?=e($data['biaya'])?>"></div>
+    <div class="form-group"><label>Biaya (Rp) *</label><input type="number" name="biaya" min="1" step="1" required value="<?=e(is_numeric($data['biaya'])?(string)(int)round((float)$data['biaya']):'')?>"></div>
     <div class="form-group full"><label>Diagnosa *</label><textarea name="diagnosa" required><?=e($data['diagnosa'])?></textarea></div>
   </div><div class="form-actions"><button class="btn">Simpan koreksi</button><a class="btn btn-outline" href="index.php">Batal</a></div></form>
 </div>
