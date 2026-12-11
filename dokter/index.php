@@ -11,6 +11,7 @@ $limit = 10;
 $offset = ($page - 1) * $limit;
 
 $specialties = $pdo->query("SELECT DISTINCT spesialis FROM dokter ORDER BY spesialis")->fetchAll(PDO::FETCH_COLUMN);
+/* Soal 4a: daftar dokter dengan filter spesialis (WHERE) */
 $where = "WHERE (d.nama_dokter LIKE :q_nama OR d.spesialis LIKE :q_spesialis)";
 $params = ['q_nama' => "%$q%", 'q_spesialis' => "%$q%"];
 if ($sp !== '') {
@@ -84,7 +85,7 @@ require __DIR__.'/../includes/header.php';
         <td><?=$r['jumlah_kunjungan'] == 0 ? '<span class="badge orange">Belum aktif</span>' : '<span class="badge green">Pernah menangani</span>'?></td>
         <td><div class="actions">
           <a class="btn btn-outline" href="form.php?id=<?=$r['id_dokter']?>">Ubah</a>
-          <a class="btn btn-light" href="hapus.php?id=<?=$r['id_dokter']?>" data-confirm="Hapus dokter ini? Dokter yang memiliki riwayat kunjungan tidak dapat dihapus.">Hapus</a>
+          <form method="post" action="hapus.php" onsubmit="return confirm('Hapus dokter ini? Dokter yang memiliki riwayat kunjungan tidak dapat dihapus.');"><input type="hidden" name="id_dokter" value="<?=$r['id_dokter']?>"><button class="btn btn-light" type="submit">Hapus</button></form>
         </div></td>
       </tr>
     <?php endforeach; ?>
