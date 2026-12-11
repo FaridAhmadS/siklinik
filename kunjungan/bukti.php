@@ -9,5 +9,5 @@ $pageTitle='Bukti Kunjungan';$active='kunjungan';$base='../';require __DIR__.'/.
 <div style="padding:20px 0;border-bottom:1px solid #edf1f6"><small class="muted">DIAGNOSA</small><p style="font-weight:700"><?=e($v['diagnosa'])?></p><small class="muted">Spesialis: <?=e($v['spesialis'])?></small></div>
 <div style="display:flex;justify-content:space-between;padding:18px 0;font-size:13px"><b>Total biaya pemeriksaan</b><strong style="font:800 20px Manrope;color:#3679e8"><?=rupiah($v['biaya'])?></strong></div>
 <p class="print-note" style="text-align:center">Terima kasih telah mempercayakan layanan kesehatan kepada SiKlinik.</p></div>
-<style>@media print{.sidebar,.topbar,.page-footer,.welcome-row .actions{display:none!important}.page-content{padding:0}.panel{box-shadow:none;border:0}}</style>
+<style>@media print{.sidebar,.topbar,.page-footer,.welcome-row,.alert{display:none!important}.page-content{padding:0}.panel{box-shadow:none;border:0}}</style>
 <?php require __DIR__.'/../includes/footer.php';?>
