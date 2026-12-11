@@ -75,6 +75,70 @@ Aplikasi SiKlinik memiliki beberapa fitur utama, yaitu:
 
 **Catatan:** File `sample_data.sql` cukup dijalankan satu kali pada database yang masih kosong.
 
+## Gambaran Umum Sistem
+
+SiKlinik merupakan sistem informasi berbasis web yang dirancang untuk membantu proses administrasi dan pengelolaan data klinik secara terkomputerisasi. Sistem ini mengintegrasikan pengelolaan data pasien, dokter, pendaftaran kunjungan, serta penyajian laporan dalam satu aplikasi.
+
+Dengan adanya sistem ini, proses pencatatan dan pengolahan data klinik menjadi lebih terstruktur sehingga memudahkan petugas dalam memperoleh informasi yang dibutuhkan.
+
+## Alur Kerja Aplikasi
+
+Alur kerja aplikasi SiKlinik terdiri dari beberapa tahapan, yaitu:
+
+1. Dashboard: Menampilkan ringkasan informasi dan data klinik.
+2. Data Pasien: Mengelola informasi pasien, mulai dari penambahan hingga perubahan data.
+3. Data Dokter: Mengelola informasi dokter dan spesialisasi.
+4. Kunjungan: Mencatat pendaftaran serta riwayat kunjungan pasien.
+5. Laporan: Menampilkan hasil pengolahan data klinik berdasarkan kebutuhan sistem.
+
+## Struktur Folder dan Fungsinya
+
+| Folder/File | Keterangan |
+|---|---|
+| `assets/` | Menyimpan file CSS, JavaScript, dan aset tampilan. |
+| `config/` | Menyimpan konfigurasi aplikasi dan koneksi database. |
+| `database/` | Menyimpan file SQL untuk struktur dan data database. |
+| `dokter/` | Mengelola informasi dokter. |
+| `includes/` | Menyimpan komponen PHP yang digunakan bersama. |
+| `kunjungan/` | Mengelola data kunjungan pasien. |
+| `laporan/` | Menampilkan laporan klinik. |
+| `pasien/` | Mengelola informasi pasien. |
+| `index.php` | Halaman utama aplikasi. |
+
+## Penjelasan Penerapan Query SQL
+
+Dalam aplikasi SiKlinik, SQL digunakan untuk mengolah data agar dapat menghasilkan informasi sesuai kebutuhan klinik.
+
+Beberapa fungsi SQL yang diterapkan antara lain:
+
+- SELECT dan WHERE untuk mengambil data berdasarkan kondisi tertentu.
+- JOIN untuk menggabungkan informasi dari beberapa tabel.
+- COUNT dan SUM untuk menghitung jumlah data dan total biaya.
+- GROUP BY untuk mengelompokkan data berdasarkan kategori.
+- HAVING untuk menyaring hasil pengelompokan.
+- ORDER BY dan LIMIT untuk mengurutkan serta membatasi hasil data.
+- AVG dan ROUND untuk menghitung dan membulatkan nilai rata-rata.
+- LEFT JOIN untuk menampilkan data yang belum memiliki hubungan dengan tabel lain.
+- TIMESTAMPDIFF untuk menghitung selisih waktu, termasuk usia pasien.
+
+Penerapan query tersebut membantu proses pengolahan data dan penyajian laporan menjadi lebih efektif.
+
+## Tujuan dan Manfaat Aplikasi
+
+Pembuatan aplikasi SiKlinik bertujuan untuk menerapkan konsep basis data lanjut dalam sebuah sistem informasi klinik.
+
+Manfaat aplikasi ini meliputi:
+
+1. Mempermudah pengelolaan data pasien dan dokter.
+2. Membantu pencatatan kunjungan pasien.
+3. Mempermudah pencarian informasi dan riwayat kunjungan.
+4. Membantu penyajian laporan berdasarkan data klinik.
+5. Menerapkan penggunaan relasi tabel dan query SQL dalam pengembangan aplikasi.
+
+## Pengembangan Sistem
+
+Untuk meningkatkan kualitas aplikasi, SiKlinik masih dapat dikembangkan melalui beberapa penambahan, seperti peningkatan keamanan data, pengelolaan hak akses pengguna, pengembangan tampilan laporan, serta penyempurnaan fitur pencarian dan penyaringan data.
+
 ## Konfigurasi Database
 
 Pengaturan koneksi database bawaan:
